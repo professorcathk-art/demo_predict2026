@@ -1,0 +1,105 @@
+@import "tailwindcss";
+@import "react-datepicker/dist/react-datepicker.css";
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  --gold: #D4AF37;
+  --dragon-red: #E63946;
+  --mysterious-purple: #6A0DAD;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-gold: var(--gold);
+  --color-dragon-red: var(--dragon-red);
+  --color-mysterious-purple: var(--mysterious-purple);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gold);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b8941f;
+}
+
+/* Date picker styles */
+.react-datepicker-wrapper {
+  width: 100%;
+}
+
+.react-datepicker__input-container input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 0.5rem;
+  color: white;
+  font-size: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.react-datepicker__input-container input:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+}
+
+.react-datepicker {
+  background: #1a1a1a;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  font-family: inherit;
+}
+
+.react-datepicker__header {
+  background: var(--mysterious-purple);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.react-datepicker__current-month {
+  color: var(--gold);
+}
+
+.react-datepicker__day-name {
+  color: var(--gold);
+}
+
+.react-datepicker__day {
+  color: white;
+}
+
+.react-datepicker__day:hover {
+  background: rgba(212, 175, 55, 0.2);
+}
+
+.react-datepicker__day--selected {
+  background: var(--gold);
+  color: black;
+}
+
+.react-datepicker__day--keyboard-selected {
+  background: rgba(212, 175, 55, 0.3);
+}
